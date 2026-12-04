@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samy Tebane — Développeur d'applications</title>
+<meta name="description" content="Portfolio de Samy Tebane, étudiant en dernière année de Bachelier en Développement d'applications à la HELB (Bruxelles). Recherche un stage du 1er février au 20 mai 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117; --panel:#151b24; --line:#253041; --ink:#e8edf4; --muted:#93a1b5;
+  --accent:#4f9cff; --accent2:#2ed3a3; --warm:#ffb454;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:rgba(13,17,23,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:"JetBrains Mono",monospace;font-weight:600;color:var(--ink)}
+.logo span{color:var(--accent2)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--ink);text-decoration:none}
+header{padding:90px 0 70px}
+.tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent2);border:1px solid rgba(46,211,163,.35);background:rgba(46,211,163,.08);padding:5px 12px;border-radius:20px;margin-bottom:22px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.1;font-weight:800;letter-spacing:-1px}
+h1 .hl{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin-top:20px;font-size:19px;color:var(--muted);max-width:680px}
+.cta{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn:hover{text-decoration:none;opacity:.9}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;font-weight:700;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.card .kind{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.5px;color:var(--warm);margin-bottom:8px}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.card ul{margin:0 0 14px 18px;color:var(--ink);font-size:14.5px}
+.card li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.chip{font-family:"JetBrains Mono",monospace;font-size:12px;padding:3px 9px;border-radius:5px;background:#1d2533;color:#b9c7da;border:1px solid var(--line)}
+.solo{font-size:12px;color:var(--accent2);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.skill h4{font-size:14px;color:var(--accent);margin-bottom:8px;font-family:"JetBrains Mono",monospace}
+.skill p{font-size:15px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+.about p{margin-bottom:12px}
+.facts{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div:last-child{border:0}
+.facts span:first-child{color:var(--muted)}
+.contact{text-align:center}
+.contact .big{font-size:22px;font-weight:600;margin:10px 0 24px}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  nav ul{display:none}
+  .about{grid-template-columns:1fr}
+  header{padding:60px 0 50px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">samy<span>.tebane</span></a>
+    <ul>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="tag">● Recherche un stage · 1er février → 20 mai 2027</div>
+    <h1>Samy Tebane<br><span class="hl">Développeur d'applications</span></h1>
+    <p class="lead">Étudiant en dernière année de Bachelier en Informatique à la HELB Ilya Prigogine (Bruxelles). Je conçois des applications web, mobiles et desktop — et j'aime voir mon code servir à de vrais utilisateurs.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Me contacter</a>
+      <a class="btn ghost" href="#projets">Voir mes projets</a>
+    </div>
+  </div>
+</header>
+
+<section id="projets">
+  <div class="wrap">
+    <h2>Projets</h2>
+    <p class="sub">Un projet de chaque type : mobile, web, desktop — et un projet d'équipe en cours.</p>
+    <div class="grid">
+
+      <article class="card">
+        <div class="kind">MOBILE · ANDROID</div>
+        <h3>SolesTrend</h3>
+        <span class="solo">Projet individuel</span>
+        <p>Un « Tinder des sneakers » : on swipe des chaussures, on retrouve ses likes et on achète ou vend sur une marketplace entre utilisateurs.</p>
+        <ul>
+          <li>Sneakers générées par une IA (API Groq, Llama 3.3)</li>
+          <li>Cache local pour rester rapide malgré la latence de l'IA</li>
+          <li>Marketplace, classement des tendances sur 7 jours</li>
+          <li>Carte OpenStreetMap pour fixer un rendez-vous</li>
+          <li>Notifications push (Firebase Cloud Messaging)</li>
+        </ul>
+        <div class="chips"><span class="chip">Java</span><span class="chip">Android</span><span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">OkHttp</span><span class="chip">REST API</span></div>
+      </article>
+
+      <article class="card">
+        <div class="kind">MOBILE · ÉQUIPE SCRUM</div>
+        <h3>HELB Campus</h3>
+        <span class="solo">Projet d'équipe (5 personnes) — en cours</span>
+        <p>L'application mobile des étudiants de la HELB : services, FAQ bilingue, notifications, informations académiques, avec un back-office web.</p>
+        <ul>
+          <li>Page profil : aide &amp; support, suppression de compte (route <code>DELETE /auth/me</code>)</li>
+          <li>Audit du schéma de la base : 4 migrations manquantes détectées et corrigées</li>
+          <li>Interface bilingue FR / EN (i18n)</li>
+          <li>Travail en sprints, branches Git et pull requests</li>
+        </ul>
+        <div class="chips"><span class="chip">React Native</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+      </article>
+
+      <article class="card">
+        <div class="kind">WEB</div>
+        <h3>HELBPost</h3>
+        <span class="solo">Projet individuel</span>
+        <p>Un réseau social de type blog : publications, profils avec statistiques en temps réel et messagerie privée.</p>
+        <ul>
+          <li>CRUD des publications avec permissions (seul l'auteur modifie)</li>
+          <li>Messagerie mise à jour sans rechargement (polling + JSON)</li>
+          <li>Graphiques en direct sur le profil (Chart.js)</li>
+          <li>Modèle relationnel : Many-to-Many, clés étrangères</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">Chart.js</span></div>
+      </article>
+
+      <article class="card">
+        <div class="kind">DESKTOP</div>
+        <h3>SneakerVault</h3>
+        <span class="solo">Projet individuel</span>
+        <p>Une application de bureau pour gérer une collection de sneakers : prix d'achat, prix de revente et profit.</p>
+        <ul>
+          <li>Architecture MVVM, interface multiplateforme</li>
+          <li>Rôles utilisateur / admin, mots de passe hachés</li>
+          <li>Statistiques de profit par marque (LINQ)</li>
+          <li>Import / export CSV, scanner de code-barres</li>
+          <li>Journal d'erreurs et sauvegarde locale JSON</li>
+        </ul>
+        <div class="chips"><span class="chip">C#</span><span class="chip">.NET 8</span><span class="chip">Avalonia</span><span class="chip">MVVM</span><span class="chip">MongoDB</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <h2>Compétences</h2>
+    <p class="sub">Ce que j'utilise dans mes projets et mes cours.</p>
+    <div class="skills">
+      <div class="skill"><h4>// langages</h4><p>Java, C#, Python, TypeScript, JavaScript, SQL</p></div>
+      <div class="skill"><h4>// frameworks</h4><p>React Native, Node.js / Express, Django, ASP.NET Core, Spring Boot, Avalonia</p></div>
+      <div class="skill"><h4>// bases de données</h4><p>PostgreSQL, SQLite, MongoDB, Firebase Firestore</p></div>
+      <div class="skill"><h4>// outils &amp; méthodes</h4><p>Git &amp; GitHub, Docker, Scrum, ERP Odoo, développement assisté par IA</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos">
+  <div class="wrap about">
+    <div>
+      <h2>À propos</h2>
+      <p>Je suis en dernière année de Bachelier en Informatique — Développement d'applications à la HELB Ilya Prigogine, après deux ans de bachelier en informatique à l'Université de Namur.</p>
+      <p>J'ai touché aux trois grands types d'applications — web, mobile et desktop — et je travaille aujourd'hui en équipe Scrum sur une vraie application utilisée par les étudiants de mon école.</p>
+      <p>Autonome et curieux : quand je bloque, je cherche, je teste, puis je pose la bonne question. Je cherche un stage où je pourrai apprendre au contact d'une équipe et contribuer à un projet concret.</p>
+    </div>
+    <div class="facts">
+      <div><span>Stage</span><span>1 fév. → 20 mai 2027</span></div>
+      <div><span>École</span><span>HELB Ilya Prigogine</span></div>
+      <div><span>Localisation</span><span>Bruxelles</span></div>
+      <div><span>Langues</span><span>Français, arabe, anglais</span></div>
+      <div><span>Mobilité</span><span>Bruxelles &amp; Wallonie</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="big"><a href="mailto:tebanesamy@gmail.com">tebanesamy@gmail.com</a></p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn primary" href="mailto:tebanesamy@gmail.com">M'écrire</a>
+      <a class="btn ghost" href="tel:+32467842944">+32 467 84 29 44</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/samy-tebane-4a4809397" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/tebanesamy-arch" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Samy Tebane · Fait à Bruxelles</footer>
+</body>
+</html>
